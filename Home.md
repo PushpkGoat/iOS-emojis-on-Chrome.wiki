@@ -5,8 +5,8 @@
 ---
 
 <div align="center">
-  <img src="image.png" width="500" alt="Emoji Preview">
-  
+  <img src="https://raw.githubusercontent.com/PushpkGoat/iOS-emojis-on-Chrome/main/image.png" width="500" alt="Emoji Preview">
+
   *Experience iOS-style emojis anywhere on the web!*  
 </div>
 
