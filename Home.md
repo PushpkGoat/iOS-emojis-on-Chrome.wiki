@@ -55,7 +55,7 @@
 <div align="center">
 
 🛡️ **Proprietary Software – Strictly Protected**  
-© 2024 **[Your Legal Name]**. All Rights Reserved.  
+© 2025 **Pushpak**. All Rights Reserved.  
 ⚠️ **Unauthorized modification or redistribution is strictly prohibited** ⚠️  
  **This extension is protected under copyright law. Any infringement will result in legal action.**  
 
@@ -64,15 +64,13 @@
 ---
 
 ##  Support & Contact
- Email: **[your@email.com]**  
- Twitter: **[@TwitterHandle]**  
- Maintained by: **[Your Name]**  
+ Maintained by: **Pushpak**  
 
 ---
 
 ##  Getting Started – Next Steps
 1. **Fork & Star** this repository ⭐
-2. **Report Issues** via GitHub [Issues](https://github.com/your-repo/issues)
+2. **Report Issues** via GitHub [Issues](https://github.com/PushpkGoat/iOS-emojis-on-Chrome/issues)
 3. **Follow Updates** for new versions & improvements
 
 Enjoy your **iOS-style emojis** anywhere, anytime! 
